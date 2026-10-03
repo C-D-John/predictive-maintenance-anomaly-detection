@@ -1,0 +1,1065 @@
+{
+  "engine_id": 4,
+  "measurements": [
+    {
+      "time_in_cycles": 1,
+      "sensor_4": 1399.93,
+      "sensor_7": 553.1,
+      "sensor_8": 2388.05,
+      "sensor_11": 47.44,
+      "sensor_12": 521.78,
+      "sensor_13": 2388.15,
+      "sensor_21": 23.3204
+    },
+    {
+      "time_in_cycles": 2,
+      "sensor_4": 1406.26,
+      "sensor_7": 553.61,
+      "sensor_8": 2388.11,
+      "sensor_11": 47.4,
+      "sensor_12": 521.7,
+      "sensor_13": 2388.1,
+      "sensor_21": 23.3056
+    },
+    {
+      "time_in_cycles": 3,
+      "sensor_4": 1409.67,
+      "sensor_7": 554.28,
+      "sensor_8": 2388.08,
+      "sensor_11": 47.41,
+      "sensor_12": 521.89,
+      "sensor_13": 2388.07,
+      "sensor_21": 23.3811
+    },
+    {
+      "time_in_cycles": 4,
+      "sensor_4": 1402.18,
+      "sensor_7": 553.57,
+      "sensor_8": 2388.11,
+      "sensor_11": 47.56,
+      "sensor_12": 521.2,
+      "sensor_13": 2388.08,
+      "sensor_21": 23.3223
+    },
+    {
+      "time_in_cycles": 5,
+      "sensor_4": 1410.31,
+      "sensor_7": 553.42,
+      "sensor_8": 2388.07,
+      "sensor_11": 47.35,
+      "sensor_12": 521.42,
+      "sensor_13": 2388.11,
+      "sensor_21": 23.2932
+    },
+    {
+      "time_in_cycles": 6,
+      "sensor_4": 1410.51,
+      "sensor_7": 552.76,
+      "sensor_8": 2388.04,
+      "sensor_11": 47.32,
+      "sensor_12": 521.43,
+      "sensor_13": 2388.11,
+      "sensor_21": 23.4034
+    },
+    {
+      "time_in_cycles": 7,
+      "sensor_4": 1411.36,
+      "sensor_7": 553.78,
+      "sensor_8": 2388.09,
+      "sensor_11": 47.33,
+      "sensor_12": 521.7,
+      "sensor_13": 2388.09,
+      "sensor_21": 23.368
+    },
+    {
+      "time_in_cycles": 8,
+      "sensor_4": 1410.31,
+      "sensor_7": 553.9,
+      "sensor_8": 2388.1,
+      "sensor_11": 47.59,
+      "sensor_12": 521.75,
+      "sensor_13": 2388.09,
+      "sensor_21": 23.2685
+    },
+    {
+      "time_in_cycles": 9,
+      "sensor_4": 1408.07,
+      "sensor_7": 553.71,
+      "sensor_8": 2388.06,
+      "sensor_11": 47.31,
+      "sensor_12": 521.54,
+      "sensor_13": 2388.09,
+      "sensor_21": 23.3591
+    },
+    {
+      "time_in_cycles": 10,
+      "sensor_4": 1411.38,
+      "sensor_7": 554.13,
+      "sensor_8": 2388.1,
+      "sensor_11": 47.44,
+      "sensor_12": 522.37,
+      "sensor_13": 2388.09,
+      "sensor_21": 23.3449
+    },
+    {
+      "time_in_cycles": 11,
+      "sensor_4": 1406.97,
+      "sensor_7": 553.07,
+      "sensor_8": 2388.08,
+      "sensor_11": 47.42,
+      "sensor_12": 521.55,
+      "sensor_13": 2388.12,
+      "sensor_21": 23.2939
+    },
+    {
+      "time_in_cycles": 12,
+      "sensor_4": 1409.7,
+      "sensor_7": 554.18,
+      "sensor_8": 2388.08,
+      "sensor_11": 47.41,
+      "sensor_12": 521.65,
+      "sensor_13": 2388.13,
+      "sensor_21": 23.2587
+    },
+    {
+      "time_in_cycles": 13,
+      "sensor_4": 1409.92,
+      "sensor_7": 553.54,
+      "sensor_8": 2388.09,
+      "sensor_11": 47.2,
+      "sensor_12": 521.66,
+      "sensor_13": 2388.11,
+      "sensor_21": 23.1774
+    },
+    {
+      "time_in_cycles": 14,
+      "sensor_4": 1400.63,
+      "sensor_7": 553.81,
+      "sensor_8": 2388.08,
+      "sensor_11": 47.54,
+      "sensor_12": 521.43,
+      "sensor_13": 2388.11,
+      "sensor_21": 23.3847
+    },
+    {
+      "time_in_cycles": 15,
+      "sensor_4": 1404.72,
+      "sensor_7": 553.61,
+      "sensor_8": 2388.08,
+      "sensor_11": 47.7,
+      "sensor_12": 521.75,
+      "sensor_13": 2388.12,
+      "sensor_21": 23.3251
+    },
+    {
+      "time_in_cycles": 16,
+      "sensor_4": 1414.51,
+      "sensor_7": 553.92,
+      "sensor_8": 2388.14,
+      "sensor_11": 47.36,
+      "sensor_12": 521.48,
+      "sensor_13": 2388.14,
+      "sensor_21": 23.2351
+    },
+    {
+      "time_in_cycles": 17,
+      "sensor_4": 1402.81,
+      "sensor_7": 553.48,
+      "sensor_8": 2388.09,
+      "sensor_11": 47.66,
+      "sensor_12": 521.63,
+      "sensor_13": 2388.12,
+      "sensor_21": 23.2218
+    },
+    {
+      "time_in_cycles": 18,
+      "sensor_4": 1400.02,
+      "sensor_7": 553.45,
+      "sensor_8": 2388.04,
+      "sensor_11": 47.41,
+      "sensor_12": 521.84,
+      "sensor_13": 2388.08,
+      "sensor_21": 23.338
+    },
+    {
+      "time_in_cycles": 19,
+      "sensor_4": 1411.29,
+      "sensor_7": 553.19,
+      "sensor_8": 2388.05,
+      "sensor_11": 47.54,
+      "sensor_12": 521.66,
+      "sensor_13": 2388.11,
+      "sensor_21": 23.2945
+    },
+    {
+      "time_in_cycles": 20,
+      "sensor_4": 1406.34,
+      "sensor_7": 553.61,
+      "sensor_8": 2388.12,
+      "sensor_11": 47.49,
+      "sensor_12": 521.88,
+      "sensor_13": 2388.12,
+      "sensor_21": 23.2911
+    },
+    {
+      "time_in_cycles": 21,
+      "sensor_4": 1404.82,
+      "sensor_7": 553.47,
+      "sensor_8": 2388.07,
+      "sensor_11": 47.59,
+      "sensor_12": 521.69,
+      "sensor_13": 2388.09,
+      "sensor_21": 23.4119
+    },
+    {
+      "time_in_cycles": 22,
+      "sensor_4": 1403.71,
+      "sensor_7": 554.1,
+      "sensor_8": 2388.07,
+      "sensor_11": 47.52,
+      "sensor_12": 521.61,
+      "sensor_13": 2388.06,
+      "sensor_21": 23.3281
+    },
+    {
+      "time_in_cycles": 23,
+      "sensor_4": 1411.22,
+      "sensor_7": 553.25,
+      "sensor_8": 2388.06,
+      "sensor_11": 47.47,
+      "sensor_12": 521.04,
+      "sensor_13": 2388.1,
+      "sensor_21": 23.3945
+    },
+    {
+      "time_in_cycles": 24,
+      "sensor_4": 1398.85,
+      "sensor_7": 553.43,
+      "sensor_8": 2388.08,
+      "sensor_11": 47.49,
+      "sensor_12": 521.82,
+      "sensor_13": 2388.14,
+      "sensor_21": 23.2984
+    },
+    {
+      "time_in_cycles": 25,
+      "sensor_4": 1396.85,
+      "sensor_7": 553.89,
+      "sensor_8": 2388.09,
+      "sensor_11": 47.42,
+      "sensor_12": 521.94,
+      "sensor_13": 2388.1,
+      "sensor_21": 23.2356
+    },
+    {
+      "time_in_cycles": 26,
+      "sensor_4": 1405.38,
+      "sensor_7": 553.98,
+      "sensor_8": 2388.1,
+      "sensor_11": 47.52,
+      "sensor_12": 521.2,
+      "sensor_13": 2388.15,
+      "sensor_21": 23.4108
+    },
+    {
+      "time_in_cycles": 27,
+      "sensor_4": 1394.09,
+      "sensor_7": 553.69,
+      "sensor_8": 2388.08,
+      "sensor_11": 47.48,
+      "sensor_12": 521.97,
+      "sensor_13": 2388.09,
+      "sensor_21": 23.3266
+    },
+    {
+      "time_in_cycles": 28,
+      "sensor_4": 1405.1,
+      "sensor_7": 553.98,
+      "sensor_8": 2388.08,
+      "sensor_11": 47.42,
+      "sensor_12": 521.78,
+      "sensor_13": 2388.12,
+      "sensor_21": 23.2559
+    },
+    {
+      "time_in_cycles": 29,
+      "sensor_4": 1401.49,
+      "sensor_7": 553.1,
+      "sensor_8": 2388.1,
+      "sensor_11": 47.53,
+      "sensor_12": 521.93,
+      "sensor_13": 2388.07,
+      "sensor_21": 23.2714
+    },
+    {
+      "time_in_cycles": 30,
+      "sensor_4": 1403.26,
+      "sensor_7": 553.74,
+      "sensor_8": 2388.11,
+      "sensor_11": 47.55,
+      "sensor_12": 521.5,
+      "sensor_13": 2388.08,
+      "sensor_21": 23.3403
+    },
+    {
+      "time_in_cycles": 31,
+      "sensor_4": 1406.76,
+      "sensor_7": 553.16,
+      "sensor_8": 2388.08,
+      "sensor_11": 47.42,
+      "sensor_12": 522.04,
+      "sensor_13": 2388.1,
+      "sensor_21": 23.2276
+    },
+    {
+      "time_in_cycles": 32,
+      "sensor_4": 1404.87,
+      "sensor_7": 553.07,
+      "sensor_8": 2388.11,
+      "sensor_11": 47.55,
+      "sensor_12": 521.27,
+      "sensor_13": 2388.09,
+      "sensor_21": 23.1465
+    },
+    {
+      "time_in_cycles": 33,
+      "sensor_4": 1408.71,
+      "sensor_7": 554.25,
+      "sensor_8": 2388.02,
+      "sensor_11": 47.45,
+      "sensor_12": 521.34,
+      "sensor_13": 2388.07,
+      "sensor_21": 23.3471
+    },
+    {
+      "time_in_cycles": 34,
+      "sensor_4": 1407.98,
+      "sensor_7": 554.39,
+      "sensor_8": 2388.11,
+      "sensor_11": 47.44,
+      "sensor_12": 521.42,
+      "sensor_13": 2388.1,
+      "sensor_21": 23.2793
+    },
+    {
+      "time_in_cycles": 35,
+      "sensor_4": 1406.68,
+      "sensor_7": 553.31,
+      "sensor_8": 2388.08,
+      "sensor_11": 47.55,
+      "sensor_12": 521.79,
+      "sensor_13": 2388.11,
+      "sensor_21": 23.3058
+    },
+    {
+      "time_in_cycles": 36,
+      "sensor_4": 1408.04,
+      "sensor_7": 553.7,
+      "sensor_8": 2388.05,
+      "sensor_11": 47.34,
+      "sensor_12": 521.42,
+      "sensor_13": 2388.09,
+      "sensor_21": 23.3727
+    },
+    {
+      "time_in_cycles": 37,
+      "sensor_4": 1411.48,
+      "sensor_7": 553.1,
+      "sensor_8": 2388.08,
+      "sensor_11": 47.5,
+      "sensor_12": 521.68,
+      "sensor_13": 2388.1,
+      "sensor_21": 23.2928
+    },
+    {
+      "time_in_cycles": 38,
+      "sensor_4": 1407.85,
+      "sensor_7": 553.51,
+      "sensor_8": 2388.02,
+      "sensor_11": 47.41,
+      "sensor_12": 521.25,
+      "sensor_13": 2388.14,
+      "sensor_21": 23.1986
+    },
+    {
+      "time_in_cycles": 39,
+      "sensor_4": 1402.97,
+      "sensor_7": 554.01,
+      "sensor_8": 2388.14,
+      "sensor_11": 47.63,
+      "sensor_12": 522.19,
+      "sensor_13": 2388.07,
+      "sensor_21": 23.3809
+    },
+    {
+      "time_in_cycles": 40,
+      "sensor_4": 1403.57,
+      "sensor_7": 553.97,
+      "sensor_8": 2388.16,
+      "sensor_11": 47.45,
+      "sensor_12": 520.91,
+      "sensor_13": 2388.08,
+      "sensor_21": 23.3558
+    },
+    {
+      "time_in_cycles": 41,
+      "sensor_4": 1408.36,
+      "sensor_7": 553.33,
+      "sensor_8": 2388.02,
+      "sensor_11": 47.57,
+      "sensor_12": 521.46,
+      "sensor_13": 2388.08,
+      "sensor_21": 23.2161
+    },
+    {
+      "time_in_cycles": 42,
+      "sensor_4": 1410.23,
+      "sensor_7": 553.99,
+      "sensor_8": 2388.1,
+      "sensor_11": 47.34,
+      "sensor_12": 521.78,
+      "sensor_13": 2388.05,
+      "sensor_21": 23.3014
+    },
+    {
+      "time_in_cycles": 43,
+      "sensor_4": 1413.24,
+      "sensor_7": 553.12,
+      "sensor_8": 2388.13,
+      "sensor_11": 47.56,
+      "sensor_12": 521.73,
+      "sensor_13": 2388.09,
+      "sensor_21": 23.3934
+    },
+    {
+      "time_in_cycles": 44,
+      "sensor_4": 1410.64,
+      "sensor_7": 553.41,
+      "sensor_8": 2388.11,
+      "sensor_11": 47.46,
+      "sensor_12": 521.49,
+      "sensor_13": 2388.08,
+      "sensor_21": 23.3138
+    },
+    {
+      "time_in_cycles": 45,
+      "sensor_4": 1401.74,
+      "sensor_7": 553.94,
+      "sensor_8": 2388.13,
+      "sensor_11": 47.42,
+      "sensor_12": 521.73,
+      "sensor_13": 2388.12,
+      "sensor_21": 23.3552
+    },
+    {
+      "time_in_cycles": 46,
+      "sensor_4": 1415.92,
+      "sensor_7": 553.82,
+      "sensor_8": 2388.14,
+      "sensor_11": 47.52,
+      "sensor_12": 521.65,
+      "sensor_13": 2388.12,
+      "sensor_21": 23.3179
+    },
+    {
+      "time_in_cycles": 47,
+      "sensor_4": 1417.65,
+      "sensor_7": 553.24,
+      "sensor_8": 2388.13,
+      "sensor_11": 47.52,
+      "sensor_12": 521.14,
+      "sensor_13": 2388.1,
+      "sensor_21": 23.2522
+    },
+    {
+      "time_in_cycles": 48,
+      "sensor_4": 1404.99,
+      "sensor_7": 554.54,
+      "sensor_8": 2388.1,
+      "sensor_11": 47.37,
+      "sensor_12": 521.36,
+      "sensor_13": 2388.08,
+      "sensor_21": 23.2818
+    },
+    {
+      "time_in_cycles": 49,
+      "sensor_4": 1403.75,
+      "sensor_7": 553.84,
+      "sensor_8": 2388.09,
+      "sensor_11": 47.31,
+      "sensor_12": 521.78,
+      "sensor_13": 2388.14,
+      "sensor_21": 23.2881
+    },
+    {
+      "time_in_cycles": 50,
+      "sensor_4": 1408.98,
+      "sensor_7": 553.48,
+      "sensor_8": 2388.07,
+      "sensor_11": 47.53,
+      "sensor_12": 520.95,
+      "sensor_13": 2388.08,
+      "sensor_21": 23.3383
+    },
+    {
+      "time_in_cycles": 51,
+      "sensor_4": 1410.57,
+      "sensor_7": 553.0,
+      "sensor_8": 2388.08,
+      "sensor_11": 47.23,
+      "sensor_12": 521.35,
+      "sensor_13": 2388.11,
+      "sensor_21": 23.2495
+    },
+    {
+      "time_in_cycles": 52,
+      "sensor_4": 1405.06,
+      "sensor_7": 553.76,
+      "sensor_8": 2388.12,
+      "sensor_11": 47.36,
+      "sensor_12": 521.61,
+      "sensor_13": 2388.06,
+      "sensor_21": 23.2774
+    },
+    {
+      "time_in_cycles": 53,
+      "sensor_4": 1404.04,
+      "sensor_7": 553.11,
+      "sensor_8": 2388.14,
+      "sensor_11": 47.6,
+      "sensor_12": 521.83,
+      "sensor_13": 2388.14,
+      "sensor_21": 23.2939
+    },
+    {
+      "time_in_cycles": 54,
+      "sensor_4": 1408.04,
+      "sensor_7": 553.49,
+      "sensor_8": 2388.09,
+      "sensor_11": 47.43,
+      "sensor_12": 521.59,
+      "sensor_13": 2388.08,
+      "sensor_21": 23.346
+    },
+    {
+      "time_in_cycles": 55,
+      "sensor_4": 1404.42,
+      "sensor_7": 553.28,
+      "sensor_8": 2388.11,
+      "sensor_11": 47.52,
+      "sensor_12": 521.01,
+      "sensor_13": 2388.08,
+      "sensor_21": 23.329
+    },
+    {
+      "time_in_cycles": 56,
+      "sensor_4": 1409.02,
+      "sensor_7": 553.11,
+      "sensor_8": 2388.1,
+      "sensor_11": 47.46,
+      "sensor_12": 521.49,
+      "sensor_13": 2388.07,
+      "sensor_21": 23.3576
+    },
+    {
+      "time_in_cycles": 57,
+      "sensor_4": 1402.8,
+      "sensor_7": 553.27,
+      "sensor_8": 2388.11,
+      "sensor_11": 47.59,
+      "sensor_12": 521.47,
+      "sensor_13": 2388.13,
+      "sensor_21": 23.3993
+    },
+    {
+      "time_in_cycles": 58,
+      "sensor_4": 1409.75,
+      "sensor_7": 553.31,
+      "sensor_8": 2388.09,
+      "sensor_11": 47.56,
+      "sensor_12": 521.12,
+      "sensor_13": 2388.09,
+      "sensor_21": 23.3269
+    },
+    {
+      "time_in_cycles": 59,
+      "sensor_4": 1405.12,
+      "sensor_7": 553.49,
+      "sensor_8": 2388.17,
+      "sensor_11": 47.53,
+      "sensor_12": 521.94,
+      "sensor_13": 2388.07,
+      "sensor_21": 23.3306
+    },
+    {
+      "time_in_cycles": 60,
+      "sensor_4": 1408.14,
+      "sensor_7": 553.78,
+      "sensor_8": 2388.13,
+      "sensor_11": 47.47,
+      "sensor_12": 521.83,
+      "sensor_13": 2388.09,
+      "sensor_21": 23.3472
+    },
+    {
+      "time_in_cycles": 61,
+      "sensor_4": 1411.08,
+      "sensor_7": 553.4,
+      "sensor_8": 2388.04,
+      "sensor_11": 47.51,
+      "sensor_12": 521.71,
+      "sensor_13": 2388.11,
+      "sensor_21": 23.1831
+    },
+    {
+      "time_in_cycles": 62,
+      "sensor_4": 1404.68,
+      "sensor_7": 552.94,
+      "sensor_8": 2388.09,
+      "sensor_11": 47.6,
+      "sensor_12": 522.05,
+      "sensor_13": 2388.07,
+      "sensor_21": 23.2809
+    },
+    {
+      "time_in_cycles": 63,
+      "sensor_4": 1414.63,
+      "sensor_7": 553.72,
+      "sensor_8": 2388.09,
+      "sensor_11": 47.54,
+      "sensor_12": 521.6,
+      "sensor_13": 2388.11,
+      "sensor_21": 23.2887
+    },
+    {
+      "time_in_cycles": 64,
+      "sensor_4": 1402.55,
+      "sensor_7": 553.63,
+      "sensor_8": 2388.14,
+      "sensor_11": 47.56,
+      "sensor_12": 522.03,
+      "sensor_13": 2388.08,
+      "sensor_21": 23.2737
+    },
+    {
+      "time_in_cycles": 65,
+      "sensor_4": 1408.79,
+      "sensor_7": 553.63,
+      "sensor_8": 2388.15,
+      "sensor_11": 47.71,
+      "sensor_12": 521.35,
+      "sensor_13": 2388.11,
+      "sensor_21": 23.3354
+    },
+    {
+      "time_in_cycles": 66,
+      "sensor_4": 1408.28,
+      "sensor_7": 553.47,
+      "sensor_8": 2388.07,
+      "sensor_11": 47.69,
+      "sensor_12": 521.7,
+      "sensor_13": 2388.12,
+      "sensor_21": 23.2943
+    },
+    {
+      "time_in_cycles": 67,
+      "sensor_4": 1401.93,
+      "sensor_7": 553.63,
+      "sensor_8": 2388.12,
+      "sensor_11": 47.23,
+      "sensor_12": 522.1,
+      "sensor_13": 2388.15,
+      "sensor_21": 23.3135
+    },
+    {
+      "time_in_cycles": 68,
+      "sensor_4": 1409.46,
+      "sensor_7": 553.26,
+      "sensor_8": 2388.07,
+      "sensor_11": 47.29,
+      "sensor_12": 520.81,
+      "sensor_13": 2388.1,
+      "sensor_21": 23.2252
+    },
+    {
+      "time_in_cycles": 69,
+      "sensor_4": 1411.8,
+      "sensor_7": 552.66,
+      "sensor_8": 2388.1,
+      "sensor_11": 47.42,
+      "sensor_12": 521.23,
+      "sensor_13": 2388.13,
+      "sensor_21": 23.299
+    },
+    {
+      "time_in_cycles": 70,
+      "sensor_4": 1414.23,
+      "sensor_7": 553.35,
+      "sensor_8": 2388.08,
+      "sensor_11": 47.63,
+      "sensor_12": 521.29,
+      "sensor_13": 2388.12,
+      "sensor_21": 23.4121
+    },
+    {
+      "time_in_cycles": 71,
+      "sensor_4": 1406.61,
+      "sensor_7": 553.52,
+      "sensor_8": 2388.1,
+      "sensor_11": 47.55,
+      "sensor_12": 521.43,
+      "sensor_13": 2388.11,
+      "sensor_21": 23.2312
+    },
+    {
+      "time_in_cycles": 72,
+      "sensor_4": 1410.92,
+      "sensor_7": 552.82,
+      "sensor_8": 2388.07,
+      "sensor_11": 47.49,
+      "sensor_12": 521.1,
+      "sensor_13": 2388.1,
+      "sensor_21": 23.2547
+    },
+    {
+      "time_in_cycles": 73,
+      "sensor_4": 1408.49,
+      "sensor_7": 552.82,
+      "sensor_8": 2388.17,
+      "sensor_11": 47.57,
+      "sensor_12": 521.33,
+      "sensor_13": 2388.08,
+      "sensor_21": 23.2707
+    },
+    {
+      "time_in_cycles": 74,
+      "sensor_4": 1409.85,
+      "sensor_7": 554.01,
+      "sensor_8": 2388.11,
+      "sensor_11": 47.61,
+      "sensor_12": 521.06,
+      "sensor_13": 2388.12,
+      "sensor_21": 23.1736
+    },
+    {
+      "time_in_cycles": 75,
+      "sensor_4": 1413.85,
+      "sensor_7": 553.16,
+      "sensor_8": 2388.07,
+      "sensor_11": 47.65,
+      "sensor_12": 521.48,
+      "sensor_13": 2388.07,
+      "sensor_21": 23.2761
+    },
+    {
+      "time_in_cycles": 76,
+      "sensor_4": 1408.32,
+      "sensor_7": 552.68,
+      "sensor_8": 2388.13,
+      "sensor_11": 47.7,
+      "sensor_12": 521.49,
+      "sensor_13": 2388.15,
+      "sensor_21": 23.2351
+    },
+    {
+      "time_in_cycles": 77,
+      "sensor_4": 1407.84,
+      "sensor_7": 553.61,
+      "sensor_8": 2388.12,
+      "sensor_11": 47.56,
+      "sensor_12": 521.45,
+      "sensor_13": 2388.1,
+      "sensor_21": 23.3326
+    },
+    {
+      "time_in_cycles": 78,
+      "sensor_4": 1404.69,
+      "sensor_7": 553.88,
+      "sensor_8": 2388.11,
+      "sensor_11": 47.67,
+      "sensor_12": 521.43,
+      "sensor_13": 2388.11,
+      "sensor_21": 23.3317
+    },
+    {
+      "time_in_cycles": 79,
+      "sensor_4": 1406.71,
+      "sensor_7": 552.08,
+      "sensor_8": 2388.11,
+      "sensor_11": 47.45,
+      "sensor_12": 521.65,
+      "sensor_13": 2388.15,
+      "sensor_21": 23.365
+    },
+    {
+      "time_in_cycles": 80,
+      "sensor_4": 1408.49,
+      "sensor_7": 553.02,
+      "sensor_8": 2388.14,
+      "sensor_11": 47.56,
+      "sensor_12": 521.35,
+      "sensor_13": 2388.11,
+      "sensor_21": 23.2736
+    },
+    {
+      "time_in_cycles": 81,
+      "sensor_4": 1399.23,
+      "sensor_7": 553.03,
+      "sensor_8": 2388.09,
+      "sensor_11": 47.63,
+      "sensor_12": 521.69,
+      "sensor_13": 2388.15,
+      "sensor_21": 23.3156
+    },
+    {
+      "time_in_cycles": 82,
+      "sensor_4": 1409.25,
+      "sensor_7": 553.54,
+      "sensor_8": 2388.15,
+      "sensor_11": 47.63,
+      "sensor_12": 521.45,
+      "sensor_13": 2388.13,
+      "sensor_21": 23.287
+    },
+    {
+      "time_in_cycles": 83,
+      "sensor_4": 1407.82,
+      "sensor_7": 553.75,
+      "sensor_8": 2388.12,
+      "sensor_11": 47.52,
+      "sensor_12": 520.79,
+      "sensor_13": 2388.08,
+      "sensor_21": 23.2948
+    },
+    {
+      "time_in_cycles": 84,
+      "sensor_4": 1413.56,
+      "sensor_7": 553.82,
+      "sensor_8": 2388.11,
+      "sensor_11": 47.7,
+      "sensor_12": 521.6,
+      "sensor_13": 2388.09,
+      "sensor_21": 23.273
+    },
+    {
+      "time_in_cycles": 85,
+      "sensor_4": 1411.42,
+      "sensor_7": 553.4,
+      "sensor_8": 2388.15,
+      "sensor_11": 47.54,
+      "sensor_12": 521.03,
+      "sensor_13": 2388.13,
+      "sensor_21": 23.3311
+    },
+    {
+      "time_in_cycles": 86,
+      "sensor_4": 1412.46,
+      "sensor_7": 553.88,
+      "sensor_8": 2388.1,
+      "sensor_11": 47.63,
+      "sensor_12": 521.4,
+      "sensor_13": 2388.1,
+      "sensor_21": 23.2294
+    },
+    {
+      "time_in_cycles": 87,
+      "sensor_4": 1418.02,
+      "sensor_7": 553.18,
+      "sensor_8": 2388.08,
+      "sensor_11": 47.43,
+      "sensor_12": 521.24,
+      "sensor_13": 2388.1,
+      "sensor_21": 23.244
+    },
+    {
+      "time_in_cycles": 88,
+      "sensor_4": 1409.42,
+      "sensor_7": 553.88,
+      "sensor_8": 2388.1,
+      "sensor_11": 47.5,
+      "sensor_12": 521.44,
+      "sensor_13": 2388.1,
+      "sensor_21": 23.3665
+    },
+    {
+      "time_in_cycles": 89,
+      "sensor_4": 1407.4,
+      "sensor_7": 553.06,
+      "sensor_8": 2388.06,
+      "sensor_11": 47.61,
+      "sensor_12": 521.16,
+      "sensor_13": 2388.13,
+      "sensor_21": 23.2897
+    },
+    {
+      "time_in_cycles": 90,
+      "sensor_4": 1413.15,
+      "sensor_7": 553.52,
+      "sensor_8": 2388.1,
+      "sensor_11": 47.39,
+      "sensor_12": 521.22,
+      "sensor_13": 2388.16,
+      "sensor_21": 23.3049
+    },
+    {
+      "time_in_cycles": 91,
+      "sensor_4": 1405.12,
+      "sensor_7": 553.18,
+      "sensor_8": 2388.13,
+      "sensor_11": 47.6,
+      "sensor_12": 521.53,
+      "sensor_13": 2388.19,
+      "sensor_21": 23.3075
+    },
+    {
+      "time_in_cycles": 92,
+      "sensor_4": 1403.33,
+      "sensor_7": 553.56,
+      "sensor_8": 2388.12,
+      "sensor_11": 47.47,
+      "sensor_12": 521.18,
+      "sensor_13": 2388.05,
+      "sensor_21": 23.3184
+    },
+    {
+      "time_in_cycles": 93,
+      "sensor_4": 1403.4,
+      "sensor_7": 553.29,
+      "sensor_8": 2388.14,
+      "sensor_11": 47.63,
+      "sensor_12": 521.59,
+      "sensor_13": 2388.09,
+      "sensor_21": 23.3769
+    },
+    {
+      "time_in_cycles": 94,
+      "sensor_4": 1411.78,
+      "sensor_7": 553.79,
+      "sensor_8": 2388.06,
+      "sensor_11": 47.58,
+      "sensor_12": 521.45,
+      "sensor_13": 2388.12,
+      "sensor_21": 23.1676
+    },
+    {
+      "time_in_cycles": 95,
+      "sensor_4": 1412.25,
+      "sensor_7": 553.18,
+      "sensor_8": 2388.18,
+      "sensor_11": 47.56,
+      "sensor_12": 521.59,
+      "sensor_13": 2388.14,
+      "sensor_21": 23.2716
+    },
+    {
+      "time_in_cycles": 96,
+      "sensor_4": 1412.05,
+      "sensor_7": 552.65,
+      "sensor_8": 2388.1,
+      "sensor_11": 47.64,
+      "sensor_12": 521.67,
+      "sensor_13": 2388.14,
+      "sensor_21": 23.2455
+    },
+    {
+      "time_in_cycles": 97,
+      "sensor_4": 1410.58,
+      "sensor_7": 553.29,
+      "sensor_8": 2388.17,
+      "sensor_11": 47.66,
+      "sensor_12": 521.37,
+      "sensor_13": 2388.14,
+      "sensor_21": 23.3226
+    },
+    {
+      "time_in_cycles": 98,
+      "sensor_4": 1415.04,
+      "sensor_7": 553.56,
+      "sensor_8": 2388.14,
+      "sensor_11": 47.56,
+      "sensor_12": 521.01,
+      "sensor_13": 2388.13,
+      "sensor_21": 23.2315
+    },
+    {
+      "time_in_cycles": 99,
+      "sensor_4": 1407.76,
+      "sensor_7": 553.31,
+      "sensor_8": 2388.16,
+      "sensor_11": 47.7,
+      "sensor_12": 521.22,
+      "sensor_13": 2388.09,
+      "sensor_21": 23.2746
+    },
+    {
+      "time_in_cycles": 100,
+      "sensor_4": 1410.14,
+      "sensor_7": 552.86,
+      "sensor_8": 2388.15,
+      "sensor_11": 47.58,
+      "sensor_12": 521.44,
+      "sensor_13": 2388.12,
+      "sensor_21": 23.3683
+    },
+    {
+      "time_in_cycles": 101,
+      "sensor_4": 1416.02,
+      "sensor_7": 553.2,
+      "sensor_8": 2388.16,
+      "sensor_11": 47.59,
+      "sensor_12": 521.03,
+      "sensor_13": 2388.08,
+      "sensor_21": 23.1697
+    },
+    {
+      "time_in_cycles": 102,
+      "sensor_4": 1418.38,
+      "sensor_7": 553.93,
+      "sensor_8": 2388.03,
+      "sensor_11": 47.61,
+      "sensor_12": 521.65,
+      "sensor_13": 2388.07,
+      "sensor_21": 23.2162
+    },
+    {
+      "time_in_cycles": 103,
+      "sensor_4": 1414.05,
+      "sensor_7": 553.07,
+      "sensor_8": 2388.09,
+      "sensor_11": 47.58,
+      "sensor_12": 521.46,
+      "sensor_13": 2388.13,
+      "sensor_21": 23.2586
+    },
+    {
+      "time_in_cycles": 104,
+      "sensor_4": 1406.16,
+      "sensor_7": 553.53,
+      "sensor_8": 2388.15,
+      "sensor_11": 47.68,
+      "sensor_12": 521.24,
+      "sensor_13": 2388.14,
+      "sensor_21": 23.2524
+    },
+    {
+      "time_in_cycles": 105,
+      "sensor_4": 1408.21,
+      "sensor_7": 554.05,
+      "sensor_8": 2388.18,
+      "sensor_11": 47.69,
+      "sensor_12": 520.94,
+      "sensor_13": 2388.12,
+      "sensor_21": 23.2725
+    },
+    {
+      "time_in_cycles": 106,
+      "sensor_4": 1406.88,
+      "sensor_7": 552.64,
+      "sensor_8": 2388.13,
+      "sensor_11": 47.65,
+      "sensor_12": 521.88,
+      "sensor_13": 2388.11,
+      "sensor_21": 23.2581
+    }
+  ]
+}
